@@ -11,3 +11,5 @@ Run it the way the grader does:
 ```sh
 python3 -P -s main.py
 ```
+
+Repacked with the kit's own compressor, so the source behind this entry travels with the submission bundle.
